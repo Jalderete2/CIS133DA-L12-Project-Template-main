@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<!-- CIS133DA | Section ___ | Lesson 12 | John Alderete -->
+<html lang="en">
+
+<head>
+    <title>Accessibility</title>
+    <meta charset="UTF-8">
+    <meta name="author" content="John Alderete">
+    <link href="css/styles.css" rel="stylesheet">
+</head>
+
+<body>
+    <header>
+        <h1>Accessibility<h1>
+        <nav>
+            <a href="#main">Accessibility</a> 
+        </nav>
+    </header>
+
+    <main id="main"> 
+        <h2>Our Commitment to Accessibility</h2>
+
+        <p>Our goal is to make this website accessible and usable for everyone, including people with disabilities.
+            We strive to folloe accessibility best practices so all users can easily navigate, understand, and interact
+            with our content. If you encounter any accessibility barriers while using this site, we welcome your feedback
+             and will work to make improvements whenever possible.
+        </p>
+
+        <img src="images/access-image.jpg" alt="Accessibility symbol">
+
+        <h3>Web Users and Web Accessibility</h3> 
+            <table>
+             <caption>Common disabilities, barriers, and accessibilty principles</caption>   
+              <tr>
+                    <th>Disability</th>
+                    <th>Description</th>
+                    <th>Common Barriers</th>
+                    <th>Accessibility Principles to Apply</th>
+                </tr>
+                  <tr>
+                    <td>Auditory</td>
+                   
+                    <td>
+                      Auditory disabilities affect a person's ability to hear sounds clearly or at all.</td>
+                    </tr>
+
+                    <td>
+                      <ul>
+                        <li>Videos without captions</li>
+                        <li>Audio-only instructions</li>
+                        <li>Products without transcripts</li>
+                      </ul> 
+                    </td>
+
+                    <td>
+                      <strong>Perceivable:</strong> Provide captions for videoes and transcripts for audio content
+                      information is available in text form.
+                    </td>
+                  </tr>
+                <tr>
+                    <td>Cognitive and Neurological</td>
+                    <td>Cognitive and neurological disabilities can affect memory, attention, learning,
+                        problem-solving, or the ability to process information.
+                    </td>
+                    <td>
+                      <ul>
+                        <li>Long blocks of text with no headings</li>
+                        <li>Confusing or inconsistent navigation</li>
+                        <li>Flashing or moving content</li>
+                        <li>Complex language or unclear instructions</li>
+                      </ul>  
+                    </td>
+                   
+                    <td>
+                      <strong>Understandable:</strong> Use clear headings, simple language, consistent layout,
+                      and predictable navigation to help users understand and interact with content.
+                    </td>
+                </tr>
+                <tr>
+                    <td>Physical</td>
+                    <td>
+                        Physical disabilities can limit a person's ability to use a mouse, keyboard,
+                        or other input devices, and may affect strength, cordination, or mobility.
+                     </td>    
+
+                
+                    <td>
+                      <ul>
+                        <li>Mouse-only navigation</li>
+                        <li>Small buttons or links that are hard to click</li>
+                        <li>lack of keyboard accessibility</li>
+                        <li>No visible focus indicator</li>
+                      </ul> 
+                    </td>
+
+                    <td>
+                      <strong>Operable:</strong> Ensure all functionality is available by keyboard,
+                      provide visible focus indicators, and use large, easy-to-select buttons and links.
+                    </td>
+                  </tr>    
+
+                <tr>
+                  <td>Speech</td>
+                    
+                  <td>
+                    Speech disabilities affect a person's ability to speak clearly or use voice-based
+                    communication, but do not affect their ability to understand or interact with content.
+                  </td>
+
+                  <td>
+                    <ul>
+                      <li>Voice-only input requirments</li>
+                      <li>Systems that require phone calls with no alternatives</li>
+                      <li>Interfaces that assume users can speak</li>
+                    </ul>
+                  </td>
+                  
+                  <td>
+                    <strong>Operable:</strong> Provide alternative to voice input, such as keyboard
+                    navigation, buttons, forms, or text-based communication options.
+                  </td>  
+                </tr>     
+                    
+                    
+                </tr>
+                <tr>
+                    <td>Visual</td>
+                    
+                    <td>
+                        Visual disabilities include low vision, color blindness, or blindness.
+                        Users may rely on screen readers, magnification, or high-contrast settings
+                        to access web content.
+                      </td>
+                    
+                      <td>
+                        <ul>
+                          <li>Images without alt text</li>
+                          <li>Low color contrast between text and background</li>
+                          <li>Improper heading structure</li>
+                          <li>Using color alone to convey meaning</li>
+                        </ul>  
+                      </td>
+
+                      <td>
+                        <strong>Perceivable</strong> Provide meaningful alt text for images,
+                        ensure sufficient color contrast, and structure content with proper
+                        headings so it works with screen readers.
+                      </td>
+                    </tr>  
+                    
+                
+            
+
+            <h1>Survey</h1>
+            <form name="myForm" id="test" action="https://secure.riosalado.edu/cis-course-resources/postscript.aspx"
+                method="post">
+                <p>We'd love to hear from you regarding the Accessibility of our website. If you'd like, please take
+                    this brief survey and leave us your name and email address if you'd like us to get back in contact
+                    with you.</p>
+
+                <fieldset>
+                  <legend>Feedback Type</legend>
+                  <p>What type of feedback would you like to share?</p> 
+
+        
+                
+              <div>
+                <input type="checkbox" id="type-suggestion" name="Type" value="Suggestion">
+                <label for="type-suggestion">Suggestion to improve the website</label>
+              </div>  
+            
+              <div>
+                <input type="checkbox" id="type-issue" name="Type" value="Issue">
+                <label for="type-issue"> Report an accessibility issue</lable>
+              </div>
+              
+              <div>
+                <input type="checkbox" id="type-comment" name="Type" value="Comment">
+                <label for="type-comment">General comment or feedback</label>
+              </div>   
+              </fieldset>
+
+               <fieldset>
+                  <legend>Satisfaction Rating</legend>
+                
+
+                
+                
+                <div>
+                <input type="radio" id="sat-5" name="Satisfaction" value="5">
+                <label for="sat-5">5 - Very Satisfied</label>
+              </div> 
+              
+              <div>
+                <input type="radio" id="sat-4" name="Satisfaction" value=4>
+                <label for="sat-4">4 - Satisfied</label>
+              </div>
+              
+              <div>
+                <input type="radio" id="sat-3" name="Satisfaction" value=3>
+                <label for="sat-3">3 - Neutral</label>
+              </div>
+              
+              <div>
+                <input type="radio" id="sat-2" name="Satisfaction" value="2">
+                <label for="sat-2">2 - Dissatisfied</label>
+              </div>
+              
+              <div>
+                <input type="radio" id="sat-1" name="Satisfaction" value="1">
+                <label for="sat-1">1 - Very dissatisfied</label>
+              </div>
+             
+            </fieldset> 
+                
+
+                <h3>Improvements</h3>
+                <p>Please enter any feedback you have to provide you with a better service:<br>
+
+                    <label for="feedback">Additional comments or suggestions:</label><br>
+                    <textarea id="feedback" name="Feedback" rows="5" cols="60"></textarea>
+                </p>
+
+                <h3>Contact Details (Optional)</h3>
+                
+                <p>
+                  <label for="contact-name">Name:</label><br> 
+                  <input type="text" id="contact-name" name="ContactName" aria-label="Name">
+
+                  
+                </p>
+                
+                <p>
+                  <label for="contact-email">Email Address:</label><br>
+                  <input type="email" id="contact-email" name="EmailAddress" aria-label="Email Address">
+                </p>
+               
+                <p>
+                  <input type="submit" value="Submit">
+                </p>
+
+            </form> 
+    </main>
+    <footer>
+        <!- Citation for image used on the page ->
+            <p style="text-align:center;">Renma, Cris (2016). [Untitled photograph of different disabilities]. Retrieved
+                from <a href="https://pixabay.com/en/accessibility-disability-1682903/">Pixabay</a></p>
+    </footer>
+</body>
+
+</html>
